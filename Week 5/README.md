@@ -1,4 +1,4 @@
-# Week 5 - Labeling and Supervised Learning
+# Week 5 - Lyrics, Labeling, and Supervised Learning
 ## Overview
 Our objective this week was to 
 - obtain lyrics from the list of failures from week 4
@@ -11,8 +11,6 @@ Our objective this week was to
 - `geniusLyrics.jsonl` - Contains the `track_id`, `track_name`, `track_artist`, and lyrics of songs from `failed_lyrics.jsonl` that were successfully queried from the Genius API.
 - `failedGenius.jsonl` - Contains the `track_id`, `track_name`, `track_artist`, error type, and error message for songs that could not be retrieved through the Genius API.
 
-### Modifications to Existing Datasets
-- `spotify_songs.csv` - added mood labels from sentiment analysis to prepare for supervised learning.
 
 ### Discarded Datasets
 - `notWordy.csv` - songs from `failed_lyrics.jsonl` that had `speechiness` below the .33 threshold. Discarded as songs at .04 in `speechiness` had lyrics, indicating that the threshold was not suitable for identifying songs with lyrics.
@@ -35,4 +33,4 @@ Our objective this week was to
 - **Preliminary Report Outline:**  Drafted section headers and one to two sentence summary of each section of final report.
 
 ## Next Steps
-- Continue with supervised learning
+- Rerun the sentiment analysis on the Huggingface model accounting for some songs exceeding the token count
