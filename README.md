@@ -37,8 +37,19 @@ Additionally, we queried the LRCLIB and Genius API for song lyrics.[^1]
 - **Data Splitting:** We divided the data randomly into three sets with 60% of the data being used for training, 20% for selecting a model, and the last 20% for evaluation as a test set.
 - **Initial Model Selection:** We compared the results from four models:  K-means, GMM with full covariance, GMM with diagonal covariance, and BIRCH.
 - **Unsupervised Learning:** We began by using K-means clustering in order to create our initial clusters. This approach yielded six distinct groups 
+- **Sentiment Analysis:** We used BERT and a model from huggingface to perform sentiment analysis and assign mood labels to prepare for supervised learning.
+- **Supervised Learning:**
+
 ## Evaluation
 
 # Weekly Progress
+- **Week 1:**
+- **Week 2:**
+- **Week 3:** Performed Principal Component Analysis (PCA), and compared the results of four different models before settling on KMeans.
+- **Week 4:** Queried the LRCLIB API in order to obtain song lyrics. Obtained song lyrics for 21,441 songs.
+- **Week 5:** Queried the Genius API in order to obtain additional song lyrics, and used a model from Huggingface and BERT to perform sentiment analysis on our lyrics.
+- **Week 6:**
+
+Please refer to the weekly readme for more detailed information
 
 # Results

@@ -1,12 +1,12 @@
-# Week 5 - Labeling and Supervised Learning
+# Week 5 - Exploratory Data Analysis & Model Selection
 ## Overview
 Our objective this week was to 
-- obtain lyrics from the list of failures from week 4
-- apply sentiment analysis on the song lyrics to generate mood labels
-- perform supervised learning
-- draft a report outline 
+- perform exploratory data analysis
+- Select an initial model for preliminary findings
 
 ## Data
+### Newly Generated Datasets
+
 
 ## Methodology
 
